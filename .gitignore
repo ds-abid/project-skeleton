@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+.env          ← secrets never go here
+*.egg-info/
+.coverage
